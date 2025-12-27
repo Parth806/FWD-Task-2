@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sneaker Shop — Home</title>
+  <link rel="stylesheet" href="D:\WEB Devlopment\LAB Experiments\Tasks\index1.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Sneaker<span>Store</span></h1>
+      <p class="tag">Comfort • Style • Street</p>
+    </div>
+
+    <nav class="nav-right">
+      <a class="cart-link" href="D:\WEB Devlopment\LAB Experiments\indexcart.html" id="cart-badge">🛒 Cart <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Fresh drops — handpicked sneakers</h2>
+      <p>Shop the latest looks. Free delivery on orders over ₹4999.</p>
+    </section>
+
+    <h2 class="section-title">Products</h2>
+
+    <section class="product-grid" aria-label="Products">
+      <!-- Product 1 -->
+      <article class="product-card">
+        <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/e/2/e247619OG-36WHT-LGRY_1.jpg?rnd=20200526195200&tr=w-720"
+           alt="Sneaker 1" loading="lazy">
+        <h3>Sneaker 1</h3>
+        <p class="price">₹2000</p>
+        <button onclick="addToCart('Sneaker 1',2000,'https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/e/2/e247619OG-36WHT-LGRY_1.jpg?rnd=20200526195200&tr=w-720');">Add to Cart</button>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card">
+        <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/0/3/036e71d31075201_1.jpg?tr=w-720"
+             alt="Sneaker 2" loading="lazy">
+        <h3>Sneaker 2</h3>
+        <p class="price">₹2200</p>
+        <button onclick="addToCart('Sneaker 2',2200,'https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/0/3/036e71d31075201_1.jpg?tr=w-720');">Add to Cart</button>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card">
+        <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/4/2/427f10dRMSORA1690_1.jpg?tr=w-720"
+             alt="Sneaker 3" loading="lazy">
+        <h3>Sneaker 3</h3>
+        <p class="price">₹2500</p>
+        <button onclick="addToCart('Sneaker 3',2500,'https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/4/2/427f10dRMSORA1690_1.jpg?tr=w-720');">Add to Cart</button>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card">
+        <img src=https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/8/8/883e7843026135001_1.jpg?tr=w-720""
+             alt="Sneaker 4" loading="lazy">
+        <h3>Sneaker 4</h3>
+        <p class="price">₹2600</p>
+        <button onclick="addToCart('Sneaker 4',2600,'https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/8/8/883e7843026135001_1.jpg?tr=w-720');">Add to Cart</button>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRxGm23W8Ti2sEAzCo0T4UlOX0_nuS1JQCsKfNBqaiHvAXX-Fw8unKQWgsa4bZBO3dFH7E3ozF4bX5LgouisY0zP3uenve2-jVLMuyAaguxwoStMXwccpC5RQ"
+             alt="Sneaker 5" loading="lazy">
+        <h3>Sneaker 5</h3>
+        <p class="price">₹2800</p>
+        <button onclick="addToCart('Sneaker 5',2800,'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRxGm23W8Ti2sEAzCo0T4UlOX0_nuS1JQCsKfNBqaiHvAXX-Fw8unKQWgsa4bZBO3dFH7E3ozF4bX5LgouisY0zP3uenve2-jVLMuyAaguxwoStMXwccpC5RQ');">Add to Cart</button>
+      </article>
+
+      <!-- Product 6 -->
+      <article class="product-card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSKf-lmIJXv_KscPs6e2MokmhLrLZDX2nfAwx8I389Yqx5FV9NCXLx4tsEfd5qW6XonozjhV_EhqlRLTe7ycxbQ7_Jxk-SgPLIJq1ysAWAO"
+             alt="Sneaker 6" loading="lazy">
+        <h3>Sneaker 6</h3>
+        <p class="price">₹3000</p>
+        <button onclick="addToCart('Sneaker 6',3000,'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSKf-lmIJXv_KscPs6e2MokmhLrLZDX2nfAwx8I389Yqx5FV9NCXLx4tsEfd5qW6XonozjhV_EhqlRLTe7ycxbQ7_Jxk-SgPLIJq1ysAWAO');">Add to Cart</button>
+      </article>
+
+      <!-- Product 7 -->
+      <article class="product-card">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQnMSLFnOXNActKYVwybHhyeMSvwH4z2bJkDDQRF73sbtamrJGT9i5hDqsmspIR8xxthHOce9zY3tpC56S5hgjepRrVqTB0vwbNc6oQviwM_FDOJ2cqJiL_agc"
+             alt="Sneaker 7" loading="lazy">
+        <h3>Sneaker 7</h3>
+        <p class="price">₹3200</p>
+        <button onclick="addToCart('Sneaker 7',3200,'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQnMSLFnOXNActKYVwybHhyeMSvwH4z2bJkDDQRF73sbtamrJGT9i5hDqsmspIR8xxthHOce9zY3tpC56S5hgjepRrVqTB0vwbNc6oQviwM_FDOJ2cqJiL_agc');">Add to Cart</button>
+      </article>
+
+      <!-- Product 8 -->
+      <article class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcReBZoGQoU5k9ctWr4UPueHerOzQy0A7y3sBjcX-LQLGzCJ0bfKz7mDLfjHUw-P-1nd5szUGtuInfkzZEcixEd1tuOMlFHxN3LH5JucTeMcVxQ5dwCxkPtr_w"
+             alt="Sneaker 8" loading="lazy">
+        <h3>Sneaker 8</h3>
+        <p class="price">₹3500</p>
+        <button onclick="addToCart('Sneaker 8',3500,'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcReBZoGQoU5k9ctWr4UPueHerOzQy0A7y3sBjcX-LQLGzCJ0bfKz7mDLfjHUw-P-1nd5szUGtuInfkzZEcixEd1tuOMlFHxN3LH5JucTeMcVxQ5dwCxkPtr_w');">Add to Cart</button>
+      </article>
+
+      <!-- Product 9 -->
+      <article class="product-card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTw9a3sJRO19Sgg0qnhGH0tPFiDHNVZ9vWuaHXPzt8f5aV0exWtCyhqPdZ-OlCoWUaFcB3D1gDOSXfIhpG3R51_iGSzj2fWM0GS0IadNBgR3niIkxC68ydu"
+             alt="Sneaker 9" loading="lazy">
+        <h3>Sneaker 9</h3>
+        <p class="price">₹3800</p>
+        <button onclick="addToCart('Sneaker 9',3800,'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTw9a3sJRO19Sgg0qnhGH0tPFiDHNVZ9vWuaHXPzt8f5aV0exWtCyhqPdZ-OlCoWUaFcB3D1gDOSXfIhpG3R51_iGSzj2fWM0GS0IadNBgR3niIkxC68ydu');">Add to Cart</button>
+      </article>
+
+      <!-- Product 10 -->
+      <article class="product-card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTeLFukQTt_KzJp5fBuhBxwL0EN9AUsu4mkcs1tV08CA5yYe35cEeh-JdjrBXhwcIEI1ZJnD_Wt-S1U25nKSTyHFA6IazejnGhsbA3OS8YKyahkeRk_aJNg"
+             alt="Sneaker 10" loading="lazy">
+        <h3>Sneaker 10</h3>
+        <p class="price">₹4000</p>
+        <button onclick="addToCart('Sneaker 10',4000,'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTeLFukQTt_KzJp5fBuhBxwL0EN9AUsu4mkcs1tV08CA5yYe35cEeh-JdjrBXhwcIEI1ZJnD_Wt-S1U25nKSTyHFA6IazejnGhsbA3OS8YKyahkeRk_aJNg');">Add to Cart</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> SneakerStore — Built with love</p>
+  </footer>
+
+  <script src="index1.js"></script>
+  <script>
+    // small UI helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+    
